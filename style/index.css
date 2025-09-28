@@ -1,0 +1,20 @@
+.card {
+    height: 100%;
+  }
+  
+  .time-box {
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 6px;
+    text-align: center;
+    color: white;
+    min-width: 70px;
+  }
+  
+  .rojo { background-color: #e74c3c; }
+  .azul { background-color: #3498db; }
+  .verde { background-color: #2ecc71; }
+  .amarillo { background-color: #f1c40f; color: black; }
+  
